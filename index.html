@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Xianzhao's Portfolio</title>
+    <link rel="canonical" href="https://xianzhaoduan.com/">
     <link rel="shortcut icon" href="./img/icon.ico">
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -22,115 +23,89 @@
 <body>
     <header>
         <h1>
-            <div class="title">D:/Xianzhao</div>
+            <span class="title">D:/Xianzhao</span>
         </h1>
     </header>
 
     <section class="intro">
         <p>Hi there 👋, this is Xianzhao(Paul) Duan.</p>
-        <p>I am a final year Computer Science student at <strong>McMaster University</strong>.</p>
-        <div class="intro-links">
-            <a class="intro-link" href="https://github.com/PaulDuanGitHub" target="_blank">
-                <i class="fab fa-github"></i>
+        <p>Currently pursuing my Master of Science in Applied Computing (CS Concentration) at the University of Toronto, specializing in the intersection of <strong>Human-Computer Interaction</strong>, <strong>Information Visualization</strong>, and <strong>creative frontend engineering</strong>.</p>
+        <nav class="intro-links" aria-label="Social and blog links">
+            <a class="intro-link" href="https://github.com/PaulDuanGitHub" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+                <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
             </a>
-            <a class="intro-link" href="https://www.linkedin.com/in/Xianzhao-Duan" target="_blank">
-                <i class="fab fa-linkedin"></i>
+            <a class="intro-link" href="https://www.linkedin.com/in/Xianzhao-Duan" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-linkedin" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+                <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
             </a>
-            <a class="intro-link" href="/blog" target="_blank">
-                <i class="fa-solid fa-blog"></i><span class="font-md">&#x2190 Checkout my BLOG!</span>
+            <a class="intro-link" href="/blog" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-blog" aria-hidden="true"></i>
+                <span>Blog</span>
+                <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
             </a>
-        </div>
+        </nav>
     </section>
 
-    <section>
-        <h2 class="section-title">Noticeable Projects</h2>
-        <div class="projects-grid">
-            <div class="project-card">
-                <img class="project-img" src="./img/vislit.png" alt="2D RPG: Shadow of the Past">
-                <div class="card-body">
-                    <h3 class="card-title">Canadian Literature Visualizations</h3>
-                    <p class="card-text">Interactive data visualizations using D3.js and React to visualize Canadian
+    <section class="projects-section">
+        <article class="projects-card">
+            <h2 class="projects-title">Noticeable Projects</h2>
+            <div class="projects-item">
+                <img class="projects-thumb" src="./img/undergrad-vis.png" alt="Preview of the Undergraduate Productivity Visualization project">
+                <div class="projects-content">
+                    <div class="projects-header">
+                        <div class="projects-main">
+                            <h3 class="projects-name">
+                                <a href="/undergrad-vis/" target="_blank" rel="noopener noreferrer">Undergraduate Productivity Visualization <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i></a>
+                            </h3>
+                            <p class="projects-meta">
+                                <span class="projects-tag">Next.js</span>
+                                <span class="projects-tag">React Three Fiber</span>
+                                <span class="projects-tag">D3</span>
+                                <span class="projects-tag">GSAP</span>
+                                <span class="projects-tag">Interactive 3D data story</span>
+                            </p>
+                        </div>
+                        <p class="projects-date">May &ndash; Nov 2026</p>
+                    </div>
+                    <p class="projects-summary">
+                        Built an award-submitted interactive 3D data story visualizing 567 workfiles and ~43,000 edits
+                        from five years of undergrad, using a spline camera system, custom D3 streamgraph, bubble
+                        timeline, punchcard heatmap, and a GSAP ScrollTrigger state machine.
+                    </p>
+                </div>
+            </div>
+            <div class="projects-item">
+                <img class="projects-thumb projects-thumb-placeholder" src="./img/vislit.png" alt="">
+                <div class="projects-content">
+                    <div class="projects-header">
+                        <div class="projects-main">
+                            <h3 class="projects-name">
+                                <a href="https://github.com/PaulDuanGitHub/VisLit" target="_blank" rel="noopener noreferrer">Canadian Literature Visualizations<i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i></a>
+                            </h3>
+                            <p class="projects-meta">
+                                <span class="projects-tag">Next.js</span>
+                                <span class="projects-tag">React</span>
+                                <span class="projects-tag">D3.js</span>
+                                <span class="projects-tag">Python</span>
+                                <span class="projects-tag">textstat</span>
+                                <span class="projects-tag">spaCy</span>
+                                <span class="projects-tag">NLP</span>
+                            </p>
+                        </div>
+                        <p class="projects-date">Aug 2025</p>
+                    </div>
+                    <p class="projects-summary">
+                        Interactive data visualizations using D3.js and React to visualize Canadian
                         literature
-                        trends, including metrics like average sentence length, readability scores, and word frequency..
+                        trends, including metrics like average sentence length, readability scores, and word frequency.
                     </p>
-                    <div class="project-actions">
-                        <a href="https://github.com/PaulDuanGitHub/VisLit" target="_blank" class="github-link">View on
-                            GitHub</a>
-                        <a href="https://paulduangithub.github.io/VisLit" target="_blank" class="preview-link">Check it
-                            Out!</a>
-                    </div>
                 </div>
             </div>
-
-            <div class="project-card">
-                <img class="project-img" src="./img/shadow.png" alt="2D RPG: Shadow of the Past">
-                <div class="card-body">
-                    <h3 class="card-title">2D RPG: Shadow of the Past</h3>
-                    <p class="card-text">A captivating 2D RPG Game in Unity drawing inspiration from the format of
-                        ancient Greek tragic drama for the storyline.</p>
-                    <div class="project-actions">
-                        <a href="https://github.com/PaulDuanGitHub/2D-RPG-Shadow-of-the-Past" target="_blank"
-                            class="github-link">View on GitHub</a>
-                        <a href="https://paulduangithub.github.io/2D-RPG-Shadow-of-the-Past/" target="_blank"
-                            class="preview-link">Check it Out!</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img class="project-img" src="./img/uts.png" alt="UTS Interactive Game">
-                <div class="card-body">
-                    <h3 class="card-title">UTS Interactive Game</h3>
-                    <p class="card-text">An Online real-time web game based on Matter.js and Socket.io.</p>
-                    <div class="project-actions">
-                        <a href="https://github.com/PaulDuanGitHub/uts-interactive" target="_blank"
-                            class="github-link">View on GitHub</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img class="project-img" src="./img/rbc.png" alt="RBC Reach">
-                <div class="card-body">
-                    <h3 class="card-title">RBC Reach</h3>
-                    <p class="card-text">Reach RBC is a kiosk system that explains RBC's newcomer banking options, books
-                        appointments for users while displaying the closest banking options, offered in 8 different
-                        languages.</p>
-                    <div class="project-actions">
-                        <a href="https://devpost.com/software/reach-rbc" target="_blank" class="github-link">View on
-                            DevPost</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img class="project-img" src="./img/pomo.png" alt="Pomo Player">
-                <div class="card-body">
-                    <h3 class="card-title">Pomo Player</h3>
-
-                    <p class="card-text">An Android MP3 player to assist individuals in practicing the Pomodoro
-                        Technique. Allows users to insert a 25-minute interval between the playback of two MP3 files.
-                    </p>
-                    <div class="project-actions">
-                        <a href="https://github.com/PaulDuanGitHub/pomo-player" target="_blank"
-                            class="github-link">View on GitHub</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img class="project-img" src="./img/mv.png" alt="Math Visualizer">
-                <div class="card-body">
-                    <h3 class="card-title">Math Visualizer</h3>
-                    <p class="card-text">A web application based on Elm. It visualize a few types of integral
-                        application question and help you with understanding calculus.</p>
-                    <div class="project-actions">
-                        <a href="https://github.com/PaulDuanGitHub/MathVisualizer" target="_blank"
-                            class="github-link">View on GitHub</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+        </article>
     </section>
 </body>
+
 </html>

@@ -1,0 +1,13 @@
+{
+  "name": "personal-site",
+  "compatibility_date": "2026-11-13",
+  "assets": {
+    "directory": "./"
+  },
+  "routes": [
+    {
+      "pattern": "xianzhaoduan.com/*",
+      "zone_name": "xianzhaoduan.com"
+    }
+  ]
+}
